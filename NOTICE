@@ -1,5 +1,5 @@
 This package compiles miniaudio, by David Reid, and stb_vorbis, by Sean Barrett, from the git
-submodule under vendor/miniaudio (miniaudio 0.11.25, commit 9634bedb5b5a2ca38c1ee7108a9358a4e233f14d).
+submodule under vendor/miniaudio (miniaudio 0.11.26, commit 877ea4a7c2601c7b0f2a44e83dfac42e6470fea6).
 Both are available under a choice of the licences below.
 
 The C3 binding itself (src/, csrc/, scripts/, test/) is MIT No Attribution; see LICENSE.
